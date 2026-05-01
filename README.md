@@ -37,30 +37,30 @@ This project builds a data-driven system to:
 ---
 
 ## 📁 Project Structure
+
+```text
 House-Price-Prediction/
-│
 ├── data/
-│ └── housing_data.csv
-│
-├── src/
-│ ├── main.py # ML pipeline (EDA + training)
-│ ├── app.py # FastAPI backend
-│ └── dashboard.py # Streamlit UI
-│
+│   └── housing_data.csv            # Raw dataset used for training
 ├── models/
-│ └── house_price_model.pkl
-│
+│   └── house_price_model.pkl       # Saved machine learning model
+├── src/
+│   ├── main.py                     # ML pipeline (EDA + training script)
+│   ├── app.py                      # FastAPI backend implementation
+│   └── dashboard.py                # Streamlit frontend code
 ├── images/
-│ ├── price_distribution.png
-│ ├── area_vs_price.png
-│ ├── bedrooms_vs_price.png
-│ ├── correlation_heatmap.png
-│ ├── actual_vs_predicted.png
-│ ├── predicted_price.png
-│ └── streamlit_UI.png
-│
-├── requirements.txt
-└── README.md
+│   ├── price_distribution.png      # Data visualization charts
+│   ├── area_vs_price.png
+│   ├── bedrooms_vs_price.png
+│   ├── correlation_heatmap.png
+│   ├── actual_vs_predicted.png
+│   ├── predicted_price.png
+│   └── streamlit_UI.png            # Screenshot of the dashboard
+├── requirements.txt                # Project dependencies
+└── README.md                       # Project documentation
+```
+
+
 
 
 ---
