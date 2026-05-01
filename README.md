@@ -136,54 +136,84 @@ The Streamlit dashboard allows users to:
 
 ## ▶️ How to Run the Project
 
+Follow these steps to get the project running on your local machine.
+
 ### 1️⃣ Clone the Repository
 ```bash
 git clone <your-repo-link>
 cd House-Price-Prediction
-2️⃣ Create Virtual Environment
+```
+
+### 2️⃣ Create Virtual Environment
+```bash
 python -m venv venv
+# On Windows:
 venv\Scripts\activate
-3️⃣ Install Dependencies
+# On macOS/Linux:
+source venv/bin/activate
+```
+
+### 3️⃣ Install Dependencies
+```bash
 pip install -r requirements.txt
-4️⃣ Run FastAPI Backend
+```
+
+### 4️⃣ Run FastAPI Backend
+```bash
 cd src
 uvicorn app:app --reload
+```
+**Access the API:**
+* **Home:** [http://127.0.0.1:8000](http://127.0.0.1:8000)
+* **Interactive API Documentation:** [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
-Open:
-👉 http://127.0.0.1:8000
-
-👉 http://127.0.0.1:8000/docs
- (API testing)
-
-5️⃣ Run Dashboard (New Terminal)
+### 5️⃣ Run Dashboard (New Terminal)
+*Open a new terminal window, activate the virtual environment, and run:*
+```bash
 cd src
 streamlit run dashboard.py
-🎯 Learning Outcomes
+```
 
-Through this project, I learned:
+---
 
-Building end-to-end ML pipelines
-Data preprocessing and feature engineering
-Regression model training and evaluation
-Model deployment using FastAPI
-Creating interactive dashboards using Streamlit
-Structuring projects for GitHub
-🚀 Future Improvements
-Deploy API & dashboard online (Render / AWS)
-Use real-world housing datasets
-Add more features (location coordinates, amenities)
-Build advanced frontend (Next.js)
-Add model explainability (SHAP values)
-💼 Use Cases
-Real estate platforms
-Property price estimation tools
-Investment decision support
-Loan risk analysis
-⭐ Final Note
+## 🎯 Learning Outcomes
 
-This project demonstrates a complete Machine Learning lifecycle — from data generation to deployment — making it a strong portfolio project for roles like:
+Through this project, I gained hands-on experience in:
+* **End-to-end ML Pipelines:** Building a full workflow from scratch.
+* **Data Engineering:** Preprocessing and feature engineering for better model performance.
+* **Model Development:** Training and evaluating regression models.
+* **Deployment:** Wrapping models in **FastAPI** for production-ready serving.
+* **UI/UX:** Creating interactive data dashboards using **Streamlit**.
+* **Project Structure:** Organizing code effectively for GitHub and collaboration.
 
-Data Analyst
-Data Scientist
-Machine Learning Engineer
-Business Analyst
+---
+
+## 💼 Use Cases
+
+This tool can be adapted for several real-world applications:
+* **Real Estate Platforms:** Instant price estimation for listings.
+* **Property Valuation:** Helping buyers and sellers understand market value.
+* **Investment Support:** Identifying underpriced properties for investors.
+* **Loan Risk Analysis:** Assisting banks in property appraisal for mortgages.
+
+---
+
+## 🚀 Future Improvements
+
+- [ ] **Cloud Deployment:** Deploy the API and dashboard online using Render, Heroku, or AWS.
+- [ ] **Advanced Datasets:** Integrate real-world housing data (e.g., Zillow or Kaggle).
+- [ ] **Enhanced Features:** Add location coordinates, neighborhood amenities, and school ratings.
+- [ ] **Modern Frontend:** Build a custom user interface using Next.js or React.
+- [ ] **Model Explainability:** Implement SHAP values to explain "why" a certain price was predicted.
+
+---
+
+## ⭐ Final Note
+
+This project serves as a strong portfolio piece for data-driven roles, demonstrating proficiency in the technical skills required for:
+* **Data Scientist**
+* **Machine Learning Engineer**
+* **Data Analyst**
+* **Business Analyst**
+
+---
